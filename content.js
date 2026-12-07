@@ -215,7 +215,15 @@ const D = {
         "软天使带领大家分享《杜伊诺哀歌》，在干枯泳池中以声音、光线和身体接触展开仪式。",
         "Soft Angel led a reading of Duino Elegies and a ritual of sound, light and bodily contact in the drained pool."
       ],
-      "photos": []
+      "photos": [
+        {
+          "src": "images/course-01-01.jpg",
+          "alt": [
+            "天使忏悔仪式 — 活动记录 1",
+            "Angel Confession Ritual — documentation 1"
+          ]
+        }
+      ]
     },
     {
       "date": [
@@ -226,7 +234,15 @@ const D = {
         "通过不同物品的触感组成采石会、不说人话、看不见天使等临时家族。",
         "Different tactile objects brought temporary families together, including stone collectors, nonhuman speakers and invisible angels."
       ],
-      "photos": []
+      "photos": [
+        {
+          "src": "images/course-02-01.jpg",
+          "alt": [
+            "分家族日：通过触感选择你的家族 — 活动记录 1",
+            "Choosing Families through Touch — documentation 1"
+          ]
+        }
+      ]
     },
     {
       "date": [
@@ -237,7 +253,15 @@ const D = {
         "在烟上写下爱语、恨语和咒语，上街传播天使信号，经历接受与拒绝。",
         "Angels wrote messages and spells on cigarettes and encountered acceptance and refusal in the streets."
       ],
-      "photos": []
+      "photos": [
+        {
+          "src": "images/course-03-01.jpg",
+          "alt": [
+            "发烟不算天使送信吗 — 活动记录 1",
+            "Is Handing Out Cigarettes Not Angelic Message Delivery? — documentation 1"
+          ]
+        }
+      ]
     },
     {
       "date": [
@@ -248,7 +272,15 @@ const D = {
         "以道具、咒语、飞行姿势和自创技能完成变身仪式与混战。",
         "Props, spells, flying gestures and invented powers formed a transformation ritual and mock battle."
       ],
-      "photos": []
+      "photos": [
+        {
+          "src": "images/course-04-01.jpg",
+          "alt": [
+            "天使变身大混战 — 活动记录 1",
+            "Angel Transformation Battle — documentation 1"
+          ]
+        }
+      ]
     },
     {
       "date": [
@@ -259,7 +291,15 @@ const D = {
         "制作街头小广告、景区标语、角色卡牌、咒语与秘密。",
         "Making street advertisements, tourist slogans, character cards, spells and secrets."
       ],
-      "photos": []
+      "photos": [
+        {
+          "src": "images/course-05-01.jpg",
+          "alt": [
+            "天使印刷厂 — 活动记录 1",
+            "Angel Printing Factory — documentation 1"
+          ]
+        }
+      ]
     },
     {
       "date": [
@@ -270,7 +310,22 @@ const D = {
         "借雅各与天使摔跤的故事重新思考能力、努力与失败。",
         "Reconsidering ability, effort and failure through the story of Jacob wrestling an angel."
       ],
-      "photos": []
+      "photos": [
+        {
+          "src": "images/course-06-01.jpg",
+          "alt": [
+            "天使摔跤课 — 活动记录 1",
+            "Angel Wrestling Class — documentation 1"
+          ]
+        },
+        {
+          "src": "images/course-06-02.jpg",
+          "alt": [
+            "天使摔跤课 — 活动记录 2",
+            "Angel Wrestling Class — documentation 2"
+          ]
+        }
+      ]
     },
     {
       "date": [
@@ -281,7 +336,22 @@ const D = {
         "分享羞耻与无力的时刻，随后戴上翅膀在黄鹤楼附近跳宅舞。",
         "Sharing moments of shame and powerlessness, then dancing in wings near the Yellow Crane Tower."
       ],
-      "photos": []
+      "photos": [
+        {
+          "src": "images/course-07-01.jpg",
+          "alt": [
+            "烂天使羞耻课 — 活动记录 1",
+            "Rotten Angel Shame Class — documentation 1"
+          ]
+        },
+        {
+          "src": "images/course-07-02.jpg",
+          "alt": [
+            "烂天使羞耻课 — 活动记录 2",
+            "Rotten Angel Shame Class — documentation 2"
+          ]
+        }
+      ]
     },
     {
       "date": [
@@ -292,7 +362,29 @@ const D = {
         "第一期开放日将废船变成闯关游戏，包括审判、占卜、驼天使挑战、三国杀擂台、腮天使街头闯关和天使凡人大即兴。",
         "The first open day transformed Feichuan into a game of trials: judgment, divination, Camel Angel’s challenge, a Three Kingdoms card-game arena, Cheek Angel’s street quest and collective improvisation."
       ],
-      "photos": []
+      "photos": [
+        {
+          "src": "images/course-08-01.jpg",
+          "alt": [
+            "天使大闯关：？ — 活动记录 1",
+            "Angel Challenge: ? — documentation 1"
+          ]
+        },
+        {
+          "src": "images/course-08-02.jpg",
+          "alt": [
+            "天使大闯关：？ — 活动记录 2",
+            "Angel Challenge: ? — documentation 2"
+          ]
+        },
+        {
+          "src": "images/course-08-03.jpg",
+          "alt": [
+            "天使大闯关：？ — 活动记录 3",
+            "Angel Challenge: ? — documentation 3"
+          ]
+        }
+      ]
     },
     {
       "date": [
@@ -303,7 +395,15 @@ const D = {
         "腮天使受《无能之人》启发，与驼天使、软天使和GV天使等寻找普通石头，尝试出售。",
         "Inspired by The Man Without Talent, Cheek Angel and fellow angels collected ordinary stones with the idea of selling them."
       ],
-      "photos": []
+      "photos": [
+        {
+          "src": "images/course-09-01.jpg",
+          "alt": [
+            "天使采石会 — 活动记录 1",
+            "Angel Stone Collecting Society — documentation 1"
+          ]
+        }
+      ]
     },
     {
       "date": [
