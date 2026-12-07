@@ -15,8 +15,8 @@ const D = {
   ],
   "people": [
     [
-      "共同组织者：Erica Zhan（zhan）",
-      "Co-organizer: Erica Zhan (zhan)"
+      "共同发起者：小软、蕴涵、zhan、jojo、稀饭",
+      "Co-initiators: Xiaoruan, Yunhan, zhan, jojo, Xifan"
     ],
     [
       "第一期开放日名单：GV天使、暴走天使、扎天使、驼天使、软天使、刺天使、戒酒天使、智能马桶天使、腮天使、束缚天使、困天使。",
