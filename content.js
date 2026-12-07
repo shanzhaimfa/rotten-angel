@@ -775,5 +775,84 @@ const D = {
       "Apr 13: Heavenly Jokes Lecture",
       "90mLBsnYZMBvbkHMDpZ3bg"
     ]
+  ],
+  "whispers": [
+    {
+      "author": [
+        "小軟",
+        "Xiaoruan"
+      ],
+      "source": 0,
+      "text": [
+        "天使對我來說是一種感覺和氣味。我討厭人們對那個天使賦予聖潔的意義，仿佛祂在任何時刻都應該力求對人們的救贖和包容。我心裏的天使不是包容的…天使其實住在一些背影裏。總有一些瞬間令妳感覺到那個天使，祂也許就是某個肮髒暑假裏躺在冰涼地板上，看見的傍晚發藍的天。\n\n其實我覺得烂天使們在一起，懶洋洋地、無聊地發發呆，粗心地做錯事情，偶爾為難吃的凡人豬腳飯生個氣，開心的時候大大的抱死好朋友，就是非常幸福的事情。我希望世界上的大家都可以打心底裏幸福起來。凡人豬腳飯很難吃，但奇迹有时候就是这样发生的。",
+        "To me, an angel is a feeling and a smell. I hate the holiness people assign to angels, as though they should always strive to redeem and embrace humanity. The angel in my heart is not all-embracing… Angels actually inhabit certain figures seen from behind. There are moments when you feel an angel: perhaps the blue evening sky you saw while lying on a cold floor during some filthy summer holiday.\n\nI think rotten angels being together, lazily and idly daydreaming, carelessly making mistakes, occasionally getting angry over terrible mortal pork-trotter rice, and hugging their best friends to death when happy, is a wonderfully happy thing. I hope everyone in the world can be happy from the bottom of their hearts. Mortal pork-trotter rice tastes awful, but sometimes miracles happen just like that."
+      ]
+    },
+    {
+      "author": [
+        "BT 稀飯",
+        "BT Xifan"
+      ],
+      "source": 0,
+      "text": [
+        "天使，就是那樣很好很好的東西。白白浪費掉了也不可惜。五年前我日本長野的 T 恤專賣店裡買到了一件 T 恤，上面畫著的是一個天使正在拉粑粑。正因為是天使，所以我就買了，如果是棕熊這種的，我應該不會買吧，是天使吸引了我，一個小娃娃的天使，哪怕拉屎都那麼吸引人。",
+        "Angels are such very, very good things. Even wasting them is no pity. Five years ago, I bought a T-shirt in a T-shirt shop in Nagano, Japan, with a picture of an angel pooping on it. I bought it precisely because it was an angel. If it had been a brown bear or something, I probably wouldn't have bought it. It was the angel that attracted me, a little baby angel, so captivating even while taking a shit."
+      ]
+    },
+    {
+      "author": [
+        "jojo 我们",
+        "jojo"
+      ],
+      "source": 0,
+      "text": [
+        "我唯一能背下来的祷告词是：亲爱的主啊，把我变好吧，但还不是现在。\n\n我不喜欢“社会参与”“公共空间”“心理咨询”这些词，听起来像工作和作业，像一种负担——是你觉得你需要做，但未必能翩翩起舞的事。他们听起来太正确了，特别像是凡人编出来的东西。\n\n很多人甚至认真研究一种叫做社会参与式艺术的东西：人类会围在桌子旁边讨论社区、伦理、方法论、可持续性，写报告，办展览。 但从天空看，这一切其实非常滑稽。因为在天使视角里，看不到你脑子里嘴巴里在瞎转几啥，只能看到：你有没有走过去。你是更近一点，还是更远一点。你是做了，还是没做。天使伦理就这么简单，简单到几乎让凡人感到不安。",
+        "The only prayer I know by heart is: Dear Lord, make me good, but not yet.\n\nI dislike words like ‘social engagement,’ ‘public space’ and ‘psychological counselling.’ They sound like work and homework, like a burden—something you feel you need to do but cannot necessarily dance your way into. They sound too correct, like things invented by mortals.\n\nMany people even seriously study something called socially engaged art: humans sit around tables discussing communities, ethics, methodology and sustainability, writing reports and putting on exhibitions. But seen from the sky, all this is rather ridiculous. From an angel’s perspective, you cannot see what is spinning around in your head or mouth. You can only see: did you walk over? Did you get a little closer or a little farther away? Did you do it or not? Angel ethics is that simple, so simple it almost makes mortals uneasy."
+      ]
+    },
+    {
+      "author": [
+        "zhan",
+        "zhan"
+      ],
+      "source": 0,
+      "text": [
+        "我的人生是从相信了天堂不存在的那一刻开始完蛋了的。\n\n有时候感觉是某一年去庙里藏了我妈交给我去捐的香火钱遭了报应。或者追溯到更早，有一天忽然发现小时候故事书里那个猫咪和人类一起居住的遥远国度是假的，互联网朋友网络天使们接二连三离别远去，花十块钱在沙滩边上买的贝壳项链失去了光泽，许多迷恋之物的真相是肤浅矫饰自恋和误解……书里，屏幕蓝光里，街道上没有天使降临。仇恨时我写许多刻薄而好斗的话语，手持武器，不会流泪。\n\n某一刻开始我的眼泪又重新变得和小时候一样多，尽管我还是没能明白天堂破灭之后应该相信哪一种真理，但后来偶尔在和某些东西嬉戏时摸到了天使的羽毛。无论如何，我开始留长发了；它曾经像天使垂下的翅膀一样包裹过我。即使在怨恨最多时我也在想象，想象有一天能再度被天使翅膀拥抱。想象你我还是天使。",
+        "My life began to fall apart the moment I came to believe heaven did not exist.\n\nSometimes I feel it was karmic retribution for pocketing the incense money my mother once gave me to donate at a temple. Or perhaps it goes back further, to the day I suddenly discovered that the distant country where cats and humans lived together in my childhood storybooks was not real. Internet friends and online angels departed one after another; the ten-yuan shell necklace I bought by the beach lost its shine; the truth behind many of my fascinations was superficiality, affectation, narcissism and misunderstanding… No angels descended in books, in the blue light of screens, or on the streets. In hatred I wrote many cutting, combative words, armed and unable to cry.\n\nAt some point my tears became as plentiful as in childhood again. Though I still did not know what truth to believe in after heaven shattered, I sometimes touched an angel’s feathers while playing with certain things. In any case, I began growing my hair long; it had once wrapped around me like an angel’s drooping wings. Even at my most resentful, I imagined being embraced by angel wings again someday. I imagined that you and I were still angels."
+      ]
+    },
+    {
+      "author": [
+        "蕴涵",
+        "Yunhan"
+      ],
+      "source": 0,
+      "text": [
+        "前段时间去了香巴拉音乐节，每天都在感慨那里是天堂。不说环境，让我更有感觉的是可以在那里做什么、遇到什么样的人。在那里做的每件事都像在天堂才能做的事，遇到的每个人都那么像天使。所以我就在想，到底是天使一样的人让那里成为了天堂，还是天堂一样的环境让人们去到那里都变成了天使？说到底，香巴拉还是一场人举办的活动，人们搭建简陋但有创造力的舞台、营地、摊位，人们决定要在那里做什么、怎么做，人们决定什么是随心所欲，又有什么规则要遵守。",
+        "Some time ago I went to the Shambhala music festival, and every day I marvelled that it was heaven. Beyond the setting, what moved me more was what I could do there and whom I could meet. Everything I did seemed possible only in heaven, and everyone I met seemed like an angel. So I wondered: did angel-like people make the place heaven, or did a heavenly environment turn those who arrived into angels? After all, Shambhala is an event organised by people. People build modest but inventive stages, camps and stalls. People decide what to do and how, what it means to follow one's heart, and what rules to observe."
+      ]
+    },
+    {
+      "author": [
+        "小車欠猫猫",
+        "Xiaocheqian Maomao"
+      ],
+      "source": 3,
+      "text": [
+        "所有人今天都会复活。想把我爱的人都吃了，吃起来是什么味道的？有时候眼泪好苦，有时候眼泪好甜。甜的人吃起来好粘舌头，我已经没有之前那么爱哭了，我吃起来是什么味道，只有天使知道。我被抱起来了。今天在教堂的时候我感到悔恨，悔恨自己是错过了那样多的东西，失去了好多的爱。我不想错过复活节，我逆着楼梯的人群上了二楼，楼上不断地下来结束的人们，他们都去拿鸡蛋，可是我一点也不想拿。我的心沉浸在那个悔恨的痛苦里，我看见十字架、彩色玻璃，和一些淅淅沥沥的眼泪。其实我…不想哭…看见教堂里的钢琴和架子鼓使我激昂了，我也想听取它们的声音。",
+        "Everyone will be resurrected today. I want to eat everyone I love. What would they taste like? Sometimes tears are bitter, sometimes sweet. Sweet people stick to the tongue. I no longer cry as much as I used to. Only angels know what I taste like. I was lifted up. In church today I felt remorse, remorse at having missed so much and lost so much love. I did not want to miss Easter. I went upstairs against the crowd coming down. They were all going to get eggs, but I did not want one at all. My heart was immersed in the pain of remorse. I saw a cross, stained glass and some drizzling tears. Actually I… did not want to cry… Seeing the piano and drums in the church stirred me. I wanted to hear their sounds too."
+      ]
+    },
+    {
+      "author": [
+        "腮天使",
+        "Cheek Angel"
+      ],
+      "source": 5,
+      "text": [
+        "天国笑话是严肃的笑话，是像溪流缓缓流淌的笑话，是妈妈讲给自己的孩子的第一个笑话，是最好地配合你舒展笑容的笑话，它没有办法量产，只能虔诚地等待它突然的降临。",
+        "Heavenly jokes are serious jokes, jokes that flow slowly like a stream, the first joke a mother tells her child, jokes that best accompany the unfolding of your smile. They cannot be mass-produced; one can only wait devoutly for their sudden descent."
+      ]
+    }
   ]
 };
