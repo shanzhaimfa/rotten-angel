@@ -29,14 +29,6 @@ const D = {
     [
       "天国笑话编撰：腮天使、扎天使、束缚天使、毛天使、刺天使、软天使、驼天使、桐榆、消毒天使。",
       "Heavenly jokes compilation: Cheek, Zha, Bondage, Hair, Thorn, Soft and Camel Angels, Tongyu and Disinfection Angel."
-    ],
-    [
-      "海报：BT稀饭、老公、嫩模（笨天鹅艺术设计工作室）；歌曲授权：午睡；空间：废船。",
-      "Posters: BT Xifan, Laogong, Nenmo (Stupid Swan Art Design Studio); song permission: Wushui; space: Feichuan."
-    ],
-    [
-      "以上为现存文章署名与名单，可能不完整；不擅自合并化名。",
-      "Credits are drawn from surviving articles and may be incomplete; aliases have not been merged without confirmation."
     ]
   ],
   "records": [
