@@ -73,8 +73,8 @@ const D = {
       "Rotten Angel Matchmaking: Finding the Sacred in Indecent Relationships, Becoming Each Other’s Ezer"
     ],
     [
-      "将天国笑话灌入时间暂停的无人岛",
-      "Pouring Heavenly Jokes into a Desert Island Where Time Has Stopped"
+      "讲座：将天国笑话灌入时间暂停的无人岛",
+      "Lecture: Pouring Heavenly Jokes into a Desert Island Where Time Has Stopped"
     ],
     [
       "天使训练：变身仪式课",
@@ -403,10 +403,11 @@ const D = {
         "Apr 12, 2 pm, announced"
       ],
       "text": [
-        "以酷儿神学为起点，设计不雅共读、阿奎纳的天使之爱、静默凝视、光照接触即兴与寻找Ezer五个环节。",
-        "A queer-theological relationship experiment with collective reading, Aquinas on angelic love, silent gazing, light-guided contact improvisation and imagining an Ezer."
+        "以酷儿神学为起点的一场关系实验，不谈理想型与硬条件，而是想象彼此成为平等救星（Ezer）。蕴涵撰写的活动公告提出五个环节：不雅共读、阿奎纳的天使之爱、静默凝视、光照接触即兴与寻找你的Ezer。",
+        "A queer-theological relationship experiment that sets aside ideal types and requirements to imagine becoming each other’s Ezer, an equal helping force. Yunhan’s announcement outlines five activities: reading Indecent Theology, exploring Aquinas’s angelic love, silent gazing, light-guided contact improvisation and finding your Ezer."
       ],
-      "photos": []
+      "photos": [],
+      "source": 4
     },
     {
       "date": [
@@ -414,10 +415,11 @@ const D = {
         "Apr 15, 8 pm, announced"
       ],
       "text": [
-        "腮天使分享关于天国笑话的研究，探讨笑话的定义、传播与聆听；软天使及智能马桶天使担任开场嘉宾。",
-        "Cheek Angel presents research on defining, circulating and listening to heavenly jokes, with opening performances announced by Soft Angel and Smart Toilet Angel."
+        "腮天使分享为期两周的天国笑话研究：天国笑话的发现、定义、与普通笑话的区别、传播、聆听，以及外星人的笑话和天国笑话的就业前景。我们不是要学会怎么去讲天国笑话，而是要学会怎么被天国笑话给逗笑。开场嘉宾为软天使与智能马桶天使。",
+        "Cheek Angel presents two weeks of research into heavenly jokes: their discovery, definition, differences from ordinary jokes, circulation and listening, as well as alien jokes and employment prospects for heavenly jokes. The aim is not to learn how to tell heavenly jokes, but how to be made to laugh by them. Opening guests: Soft Angel and Smart Toilet Angel."
       ],
-      "photos": []
+      "photos": [],
+      "source": 5
     },
     {
       "date": [
